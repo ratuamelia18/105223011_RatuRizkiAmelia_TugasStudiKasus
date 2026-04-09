@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dashboard Perpustakaan"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Statistik: Loading..."
+        android:background="#E3F2FD"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pilih Buku:"
+        android:layout_marginTop="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerBuku"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnPinjam"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pinjam Buku (Transaksi)"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Laporan Peminjaman Aktif:"
+        android:layout_marginTop="24dp"
+        android:textStyle="italic"/>
+
+    <TextView
+        android:id="@+id/tvLaporan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Belum ada data."
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daftar Jurnal (Internal Storage):"
+        android:layout_marginTop="32dp"
+        android:textStyle="bold"/>
+
+    <Button
+        android:id="@+id/btnTulisJurnal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tulis Jurnal Baru (File Storage)"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#4CAF50"/>
+
+    <TextView
+        android:id="@+id/tvDaftarJurnal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Memuat jurnal..."
+        android:layout_marginTop="8dp"
+        android:padding="8dp"
+        android:background="#F5F5F5"/>
+
+</LinearLayout>
